@@ -1,0 +1,144 @@
+###############################################################################
+# Root .gitignore
+# Project structure:
+# ├── frontend/   -> Angular application
+# └── backend/    -> Spring Boot application
+###############################################################################
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+############################
+# IDEs & Editors
+############################
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+.factorypath
+
+############################
+# Logs
+############################
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+############################
+# Environment files
+############################
+.env
+.env.*
+!.env.example
+!.env.template
+
+############################
+# Archives
+############################
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+###############################################################################
+# Frontend (Angular)
+###############################################################################
+
+# Dependencies
+/frontend/node_modules/
+
+# Angular build output
+/frontend/dist/
+/frontend/out-tsc/
+/frontend/.angular/
+/frontend/.angular/cache/
+
+# Coverage
+/frontend/coverage/
+
+# Cache
+/frontend/.cache/
+/frontend/.eslintcache
+
+# Package manager
+/frontend/.npm/
+/frontend/.pnpm-store/
+/frontend/.yarn/
+frontend/.yarn/*
+!frontend/.yarn/patches
+!frontend/.yarn/plugins
+!frontend/.yarn/releases
+!frontend/.yarn/sdks
+!frontend/.yarn/versions
+
+###############################################################################
+# Backend (Spring Boot / Maven / Gradle)
+###############################################################################
+
+# Maven
+/backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+/backend/build/
+/backend/.gradle/
+
+# Java
+/backend/*.class
+/backend/**/*.class
+
+# Spring Boot
+/backend/logs/
+/backend/*.log
+
+# Local configuration
+/backend/application-local.yml
+/backend/application-local.yaml
+/backend/application-local.properties
+
+###############################################################################
+# Java
+###############################################################################
+
+*.class
+hs_err_pid*
+replay_pid*
+
+###############################################################################
+# Test Reports
+###############################################################################
+
+coverage/
+reports/
+test-output/
+surefire-reports/
+
+###############################################################################
+# Temporary files
+###############################################################################
+
+tmp/
+temp/
+.cache/
+
+###############################################################################
+# Misc
+###############################################################################
+
+*.orig
+*.rej
